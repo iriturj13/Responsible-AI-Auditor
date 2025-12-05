@@ -1,0 +1,5 @@
+{
+  "name": "Responsible AI Auditor",
+  "description": "An AI-powered tool to audit marketing content for fairness, safety, and neutrality using the Google Responsible AI principles.",
+  "requestFramePermissions": []
+}
